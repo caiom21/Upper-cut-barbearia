@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Upper Cut</title>
+    <link rel="stylesheet" href="/custom.css">
+
+<body>
+    <header>
+
+        <!-- Header com Menu -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#"><i class="bi bi-scissors text-warning"></i><img
+                        src="/img/WhatsApp Image 2026-01-09 at 01.21.25.jpeg" alt="logo" width="60" height="60"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+
+            <!-- Home Hero -->
+            <section id="home" class="hero d-flex align-items-center text-center text-white py-6 ">
+                <div class="container">
+                    <h1 class="display-3 fw-bold mb-4">Cortes Premium para Homens Modernos</h1>
+                    <p class="lead mb-4">Experiência única de barbearia com os melhores profissionais.</p>
+                    <a href="#contato" class="btn btn-primary btn-lg">Agende Agora</a>
+                </div>
+            </section>
+
+            <!-- Serviços com Carrossel de Imagens -->
+            <section id="servicos" class="py-5 bg-secondary bg-opacity-10">
+                <div class="container">
+                    <h2 class="text-center display-5 fw-bold mb-5">Galeria de Serviços</h2>
+
+                    <!-- Carrossel de Imagens -->
+                    <div id="carouselServicos" class="carousel slide shadow-lg mx-auto" style="max-width: 900px;"
+                        data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselServicos" data-bs-slide-to="0"
+                                class="active"></button>
+                            <button type="button" data-bs-target="#carouselServicos" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#carouselServicos" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#carouselServicos" data-bs-slide-to="3"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="/img/WhatsApp Image 2026-01-09 at 00.58.55 (3).jpeg" class="d-block w-100"
+                                    alt="Corte Clássico" style="height: 500px; object-fit: cover;">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+                                    <h5>Corte Clássico</h5>
+                                    <p>Estilo impecável para o dia a dia. R$ 45.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="/img/WhatsApp Image 2026-01-09 at 00.58.55 (1).jpeg" class="d-block w-100"
+                                    alt="Fazenda de Barba" style="height: 500px; object-fit: cover;">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+                                    <h5>Fazenda de Barba</h5>
+                                    <p>Modelagem precisa com navalha. R$ 35.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="/img/WhatsApp Image 2026-01-09 at 00.58.55.jpeg" class="d-block w-100"
+                                    alt="Sobrancelhas" style="height: 500px; object-fit: cover;">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+                                    <h5>Design de Sobrancelha</h5>
+                                    <p>Alinhamento perfeito. R$ 25.</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="/img/WhatsApp Image 2026-01-09 at 00.58.56 (3).jpeg" class="d-block w-100"
+                                    alt="Pacote Completo" style="height: 500px; object-fit: cover;">
+                                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
+                                    <h5>Pacote Completo</h5>
+                                    <p>Corte + Barba + Sobrancelha. R$ 90.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselServicos"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselServicos"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Próximo</span>
+                        </button>
+                    </div>
+
+                    <!-- Cartões Mantidos Abaixo -->
+                    <div class="row g-4 mt-5">
+                        <!-- Mantenha seus cartões originais aqui -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sobre Nós -->
+            <section id="sobre" class="py-5 bg-light">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <h2 class="display-5 fw-bold mb-4">Sobre Nós</h2>
+                            <p>Fundada em Bezerros, Pernambuco, a barbearia Upper Cut oferece serviços premium
+                                há
+                                mais de 10 anos. Nossa equipe de barbeiros experientes usa técnicas modernas e produtos
+                                de
+                                alta qualidade para garantir o melhor visual para você.</p>
+                            <p>Ambiente acolhedor, atendimento personalizado e compromisso com a satisfação do cliente.
+                            </p>
+                        </div>
+                        <div class="col-lg-6">
+                            <img src="/img/WhatsApp Image 2026-01-09 at 00.58.55 (4).jpeg"
+                                class="img-fluid rounded shadow" alt="Equipe">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Serviços -->
+            <section id="servicos" class="py-5">
+                <div class="container">
+                    <h2 class="text-center display-5 fw-bold mb-5">Nossos Serviços</h2>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow border-0">
+                                <img src="/img/WhatsApp Image 2026-01-09 at 00.58.56 (1).jpeg" class="card-img-top"
+                                    alt="Corte">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Corte Clássico</h5>
+                                    <p class="card-text">Corte moderno e clássico para todos os estilos. R$ 45.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow border-0">
+                                <img src="/img/WhatsApp Image 2026-01-09 at 00.58.56 (2).jpeg" class="card-img-top"
+                                    alt="Barba">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Fazenda de Barba</h5>
+                                    <p class="card-text">Modelagem perfeita da barba com navalha. R$ 35.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow border-0">
+                                <img src="/img/WhatsApp Image 2026-01-09 at 00.58.55 (2).jpeg" class="card-img-top"
+                                    alt="Sobrancelha">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title">Design de Sobrancelha</h5>
+                                    <p class="card-text">Sobrancelhas alinhadas com precisão. <br> R$ 25.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Depoimentos Carrossel -->
+            <section id="depoimentos" class="py-5 bg-dark text-white">
+                <div class="container">
+                    <h2 class="text-center display-5 fw-bold mb-5">O que Nossos Clientes Dizem</h2>
+                    <div id="carouselDepoimentos" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active text-center">
+                                <blockquote class="blockquote">
+                                    <p>"Melhor barbearia da região! Corte perfeito e atendimento excelente."</p>
+                                </blockquote>
+                                <div class="blockquote-footer">João Silva, Bezerros</div>
+                            </div>
+                            <div class="carousel-item text-center">
+                                <blockquote class="blockquote">
+                                    <p>"A barba ficou impecável. Profissionais caprichosos!"</p>
+                                </blockquote>
+                                <div class="blockquote-footer">Pedro Santos, Pernambuco</div>
+                            </div>
+                            <div class="carousel-item text-center">
+                                <blockquote class="blockquote">
+                                    <p>"Ambiente top e serviço rápido. Recomendo!"</p>
+                                </blockquote>
+                                <div class="blockquote-footer">Carlos Oliveira</div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDepoimentos"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselDepoimentos"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contato -->
+            <section id="contato" class="py-5 bg-light">
+                <div class="container">
+                    <h2 class="text-center display-5 fw-bold mb-5">Entre em Contato</h2>
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <form>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Nome</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Telefone/WhatsApp</label>
+                                        <input type="tel" class="form-control" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Email</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Mensagem</label>
+                                    <textarea class="form-control" rows="5" required></textarea>
+                                </div>
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-dark btn-lg">Enviar Mensagem</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1/dist/es-module-shims.min.js"
+            crossorigin="anonymous"></script>
+        <script type="importmap">
+    {
+      "imports": {
+        "@popperjs/core": "https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/esm/popper.min.js",
+        "bootstrap": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.esm.min.js"
+      }
+    }
+    </script>
+        <script type="module">
+            import * as bootstrap from 'bootstrap'
+
+            new bootstrap.Popover(document.getElementById('popoverButton'))
+        </script>
+</body>
+
+</html>

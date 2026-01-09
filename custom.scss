@@ -1,0 +1,38 @@
+// 1. Variáveis personalizadas ANTES de importar Bootstrap
+$primary: #0a0a0f;
+$secondary: #1a1523;
+$success: #bc13fe;
+$danger: #8a2be2;
+$warning: #04d9ff;
+$info: #2d1b3f;
+$light: #00204d;
+$dark: #0f1a29;
+
+// Tema escuro como padrão
+$enable-shadows: true;
+$enable-gradients: true;
+$border-radius: 0.75rem;
+
+// Fundo geral escuro
+$body-bg: #111827;
+$body-color: #f9fafb;
+
+// Navbar e cards escuros
+$navbar-dark-bg: $dark;
+$card-cap-bg: $secondary;
+
+// Botões com destaque #1437f3
+$btn-padding-y: 0.75rem;
+$btn-padding-x: 1.75rem;
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+.py-5 {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important;
+}
+
+.py-6 {
+  padding-top: 5rem !important;
+  padding-bottom: 3rem !important;
+}
